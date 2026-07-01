@@ -1,0 +1,46 @@
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 3rem 1.5rem;
+  border-radius: var(--border-radius);
+  background-color: var(--bg-card);
+  border: 1px dashed var(--border-color);
+  max-width: 440px;
+  margin: 1.5rem auto;
+  animation: fadeIn 0.3s ease-out;
+}
+
+.empty-state-icon {
+  color: var(--text-tertiary);
+  margin-bottom: 1rem;
+  opacity: 0.7;
+  transition: all 0.15s ease;
+}
+
+.empty-state:hover .empty-state-icon {
+  color: var(--primary-color);
+}
+
+.empty-state-title {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 0.375rem;
+}
+
+.empty-state-message {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+  margin-bottom: 1.25rem;
+  max-width: 300px;
+}
+
+.empty-state-btn {
+  display: inline-flex;
+  align-items: center;
+  font-weight: 500;
+}
